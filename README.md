@@ -91,6 +91,8 @@ Sivu seuraa oletuksena laitteen teemaa, mutta käyttäjä voi valita vaalean tai
 | Näppäimistö: Tab koko sivun läpi, fokus näkyy, teemavalikko nuolilla | ✓ | – | – | ✓ (teemavalikko) |
 | Reduced motion: ei animaatioita (DevTools → Rendering → prefers-reduced-motion: reduce) | ✓ | – | – | – |
 | @layer-jako ei muuttanut ulkoasua (laskettu tyyli ennen ja jälkeen) | – | – | – | ✓ |
+| Rikkinäinen tallennettu tila (`{rikki`, `null`): sivu toimii tyhjästä tilasta, virhe konsolissa | ✓ | – | – | ✓ (`null`) |
+| Tallennus estetty (simuloitu konsolissa): varoitusdialogi kerran, viesti kokoutuu, ei kaatumista | ✓ | – | – | ✓ |
 
 Tunnettu rajoitus: Instagramin ja muiden sovellusten sisäinen selain käyttää omaa tallennustilaansa, joten merkinnät eivät näy, jos sivun avaa myöhemmin tavallisessa selaimessa. Sivun yläosassa on tästä huomio.
 
